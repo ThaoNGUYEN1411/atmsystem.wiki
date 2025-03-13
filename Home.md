@@ -12,5 +12,5 @@ Atm System
 ![image](https://github.com/user-attachments/assets/b0d23684-2b41-40bc-a248-4588e7314665)
 
 ### UML
-![image](https://github.com/user-attachments/assets/bc30d608-f186-4e48-9e1c-724284b6b376)
+![image](https://github.com/user-attachments/assets/b939ae9e-2d5b-4d48-b5ed-269845a19808)
 
